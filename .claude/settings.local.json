@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"c:/Users/Usuario/Desktop/IA4Devs/estructura-inicial/agents/doc-generator\")",
+      "Bash(mkdir -p \"c:/Users/Usuario/Desktop/IA4Devs/estructura-inicial/agents/doc-generator/skills\")",
+      "Bash(mkdir -p \"c:/Users/Usuario/Desktop/IA4Devs/estructura-inicial/agents/doc-generator/rules\")",
+      "Bash(mkdir -p \"c:/Users/Usuario/Desktop/IA4Devs/estructura-inicial/prompts\")",
+      "Bash(mkdir -p \"c:/Users/Usuario/Desktop/IA4Devs/estructura-inicial/output\")"
+    ]
+  }
+}
